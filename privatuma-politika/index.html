@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f5f1">
+<title>Privātuma politika | SIA MEBTEX</title>
+<meta name="description" content="SIA MEBTEX privātuma politika: kādus personas datus apstrādājam, kad sazināties ar mums, un kādas ir jūsu tiesības.">
+<link rel="canonical" href="https://mebtex.lv/privatuma-politika/">
+<link rel="icon" href="/img/mebtex-icon.png" type="image/png" sizes="270x270">
+<link rel="apple-touch-icon" href="/img/mebtex-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap">
+<style>
+:root {
+  --color-paper: #f4f5f1;
+  --color-paper-deep: #e9ebe5;
+  --color-white: #ffffff;
+  --color-ink: #171915;
+  --color-ink-soft: #454a42;
+  --color-line: #cfd3ca;
+  --color-accent: #315c45;
+  --color-accent-deep: #234332;
+  --font-sans: "Geist", "Segoe UI", Arial, sans-serif;
+  --header-height: 88px;
+  --shell: 1440px;
+  --gutter: clamp(20px, 3.2vw, 52px);
+  --radius: 4px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { max-width: 100%; }
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+button { color: inherit; font: inherit; border: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+h1, h2, p { margin: 0; }
+::selection { color: var(--color-white); background: var(--color-accent); }
+:focus-visible { outline: 3px solid var(--color-accent-deep); outline-offset: 4px; }
+.skip-link {
+  position: fixed; z-index: 1000; top: 12px; left: 12px; padding: 12px 16px;
+  color: var(--color-white); background: var(--color-accent-deep);
+  transform: translateY(-150%); transition: transform 180ms ease;
+}
+.skip-link:focus { transform: translateY(0); }
+.shell { width: min(100%, var(--shell)); margin-inline: auto; padding-inline: var(--gutter); }
+
+.button {
+  display: inline-flex; min-height: 52px; align-items: center; justify-content: center;
+  padding: 14px 22px; border: 1px solid var(--color-ink); border-radius: var(--radius);
+  color: var(--color-white); background: var(--color-ink);
+  font-size: 0.95rem; font-weight: 650; line-height: 1.15; text-align: center;
+  transition: color 220ms var(--ease-out), background 220ms var(--ease-out), border-color 220ms var(--ease-out), transform 220ms var(--ease-out);
+}
+.button:hover { border-color: var(--color-accent); background: var(--color-accent); transform: translateY(-2px); }
+.button-small { min-height: 44px; padding: 11px 16px; font-size: 0.875rem; }
+
+/* Header */
+.site-header {
+  position: sticky; z-index: 100; top: 0; height: var(--header-height);
+  border-bottom: 1px solid rgba(23, 25, 21, 0.11); background: var(--color-paper);
+}
+.header-inner { display: flex; height: 100%; align-items: center; justify-content: space-between; gap: 28px; }
+.brand { display: inline-flex; flex: 0 0 auto; min-height: 44px; align-items: center; }
+.brand img { width: 176px; height: auto; mix-blend-mode: multiply; }
+.header-actions { display: flex; align-items: center; gap: 18px; }
+.language-switcher { display: flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--color-line); border-radius: var(--radius); }
+.language-button {
+  min-width: 44px; min-height: 44px; padding: 0 6px; border-radius: 2px;
+  color: #595e56; background: transparent; font-size: 0.8125rem; font-weight: 680; cursor: pointer;
+  transition: color 180ms ease, background 180ms ease;
+}
+.language-button:hover { color: var(--color-ink); background: var(--color-paper-deep); }
+.language-button.is-active { color: var(--color-white); background: var(--color-accent); }
+
+/* Policy */
+.legal { padding-block: clamp(56px, 8vw, 128px) clamp(72px, 9vw, 144px); }
+.back-link {
+  display: inline-flex; min-height: 44px; align-items: center; gap: 9px;
+  margin-bottom: clamp(28px, 4vw, 56px); font-size: 0.95rem; font-weight: 660;
+}
+.back-link svg { width: 20px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; transition: transform 220ms var(--ease-out); }
+.back-link:hover svg { transform: translateX(-4px); }
+.legal-head {
+  display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.45fr); gap: 7vw; align-items: end;
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+.section-kicker {
+  margin-bottom: 18px; color: var(--color-accent);
+  font-size: 0.8125rem; font-weight: 720; letter-spacing: 0.13em; line-height: 1.2; text-transform: uppercase;
+}
+.legal h1 {
+  max-width: 12ch; font-size: clamp(2.25rem, 6.1vw, 5.6rem); font-weight: 560;
+  letter-spacing: -0.045em; line-height: 0.98; text-wrap: balance; overflow-wrap: break-word;
+}
+.legal [lang="ru"] h1 { max-width: none; font-size: clamp(1.625rem, 4.4vw, 4.2rem); }
+.legal h1 .word { display: inline-block; }
+.legal-lead { max-width: 34rem; color: var(--color-ink-soft); font-size: clamp(1rem, 1.4vw, 1.2rem); text-wrap: pretty; }
+.legal-date { margin-top: 14px; color: #5f655c; font-size: 0.875rem; }
+.policy-item {
+  display: grid; grid-template-columns: minmax(0, 0.45fr) minmax(0, 1.55fr); gap: 7vw;
+  padding-block: clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--color-line);
+}
+.policy-item:last-child { border-bottom: 1px solid var(--color-line); }
+.policy-item h2 {
+  display: flex; gap: 14px; font-size: clamp(1.25rem, 1.8vw, 1.6rem); font-weight: 560;
+  letter-spacing: -0.03em; line-height: 1.15;
+}
+.policy-item h2 span { flex: none; color: var(--color-accent); font-variant-numeric: tabular-nums; }
+.policy-body { display: grid; gap: 12px; max-width: 44rem; color: var(--color-ink-soft); font-size: clamp(1rem, 1.2vw, 1.0625rem); text-wrap: pretty; }
+.policy-body a { color: var(--color-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.policy-body a:hover { color: var(--color-accent); }
+
+/* Footer */
+.site-footer { padding-block: 54px 34px; border-top: 1px solid #d9dcd5; background: var(--color-paper); }
+.footer-main, .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.footer-brand { display: inline-flex; min-height: 44px; align-items: center; }
+.footer-brand img { width: 156px; height: auto; mix-blend-mode: multiply; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 4px 30px; }
+.footer-links a {
+  position: relative; display: inline-flex; min-width: 44px; min-height: 44px; align-items: center;
+  font-size: 0.875rem; font-weight: 590; white-space: nowrap;
+}
+.footer-links a::after {
+  position: absolute; right: 0; bottom: 4px; left: 0; height: 1px; background: currentColor; content: "";
+  transform: scaleX(0); transform-origin: right; transition: transform 220ms var(--ease-out);
+}
+.footer-links a:hover::after, .footer-links a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
+.footer-bottom {
+  align-items: flex-end; margin-top: 46px; padding-top: 24px; border-top: 1px solid var(--color-line);
+  color: #5f655c; font-size: 0.875rem;
+}
+
+@media (max-width: 1180px) {
+  :root { --header-height: 80px; }
+  .header-quote { display: none; }
+}
+@media (max-width: 900px) {
+  :root { --header-height: 74px; }
+  .brand img { width: 160px; }
+  .legal-head, .policy-item { grid-template-columns: 1fr; gap: 18px; }
+  .legal-head { gap: 26px; }
+}
+@media (max-width: 680px) {
+  :root { --gutter: 16px; }
+  .header-inner { gap: 10px; }
+  .language-switcher { gap: 0; }
+  .brand img { width: 132px; }
+  .header-actions { gap: 8px; }
+  .footer-main, .footer-bottom { align-items: flex-start; flex-direction: column; }
+  .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; width: 100%; }
+  .footer-links a:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 390px) {
+  .brand img { width: 104px; }
+  .header-inner { gap: 6px; }
+  .header-actions { gap: 4px; }
+  .language-switcher { padding: 2px; gap: 1px; }
+  .language-button { min-width: 44px; padding: 0 3px; }
+}
+@media (max-width: 350px) {
+  :root { --gutter: 12px; }
+  .brand img { width: 84px; }
+  .language-button { padding: 0 2px; }
+}
+@media (forced-colors: active) {
+  .language-button.is-active { border: 2px solid ButtonText; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+@media print {
+  .site-header, .back-link { display: none !important; }
+  body { color: #000; background: #fff; }
+  .policy-item { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#saturs" data-i18n="skipLink">Pāriet uz saturu</a>
+
+<header class="site-header">
+  <div class="header-inner shell">
+    <a class="brand" href="/" aria-label="MEBTEX sākumlapa" data-i18n-aria="brandHome">
+      <img src="/img/mebtex-logo.png" width="353" height="66" alt="MEBTEX Mēbeļu tehnoloģijas">
+    </a>
+    <div class="header-actions">
+      <div class="language-switcher" role="group" aria-label="Valoda" data-i18n-aria="languageLabel">
+        <button class="language-button is-active" type="button" data-lang="lv" aria-pressed="true">LV</button>
+        <button class="language-button" type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <button class="language-button" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="button button-small header-quote" href="/#pieteikums" data-i18n="ctaQuote">Saņemt cenas piedāvājumu</a>
+    </div>
+  </div>
+</header>
+
+<main id="saturs" class="legal">
+  <div class="shell">
+    <a class="back-link" href="/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-i18n="back">Uz sākumlapu</span></a>
+
+    <article lang="lv" data-policy="lv">
+      <div class="legal-head">
+        <div>
+          <p class="section-kicker">SIA MEBTEX</p>
+          <h1>Privātuma politika</h1>
+        </div>
+        <div>
+          <p class="legal-lead">Šeit aprakstīts, kādus personas datus mēs apstrādājam, kad sazināties ar mums, un kādas ir jūsu tiesības.</p>
+          <p class="legal-date">Spēkā no 2026. gada 16. decembra.</p>
+        </div>
+      </div>
+      <section class="policy-item">
+        <h2><span>01</span>Pārzinis</h2>
+        <div class="policy-body">
+          <p>Personas datu pārzinis ir SIA MEBTEX, reģ. Nr. 40003777644, adrese: Līves iela 13A, Rīga, LV-1002.</p>
+          <p>Saziņai: <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>, <a href="tel:+37129284946">+371 29284946</a>.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>02</span>Kādus datus apstrādājam</h2>
+        <div class="policy-body">
+          <p>Datus, ko jūs paši mums nosūtāt pa e-pastu vai sniedzat pa tālruni: vārds, tālruņa numurs, e-pasta adrese, izvēlētais pasūtījuma veids un projekta apraksts, kā arī cita informācija, ko pievienojat vēstulei.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>03</span>Nolūks un pamats</h2>
+        <div class="policy-body">
+          <p>Datus izmantojam, lai atbildētu uz jūsu pieprasījumu, sagatavotu cenas piedāvājumu un vienotos par darbu un termiņiem.</p>
+          <p>Pamats: pasākumi pēc jūsu pieprasījuma pirms līguma noslēgšanas un līguma izpilde (VDAR 6. panta 1. punkta b) apakšpunkts), kā arī mūsu leģitīmās intereses atbildēt uz saņemtajām vēstulēm (VDAR 6. panta 1. punkta f) apakšpunkts).</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>04</span>Kā darbojas pieteikuma forma</h2>
+        <div class="policy-body">
+          <p>Forma vietnē nesūta datus uz vietnes serveri. Tā atver jūsu e-pasta programmu ar sagatavotu vēstuli, kas adresēta <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>. Vēstule tiek nosūtīta tikai tad, kad jūs paši to nosūtāt savā e-pasta programmā.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>05</span>Sīkdatnes un tehniskie dati</h2>
+        <div class="policy-body">
+          <p>Vietne neizmanto sīkdatnes, statistikas vai reklāmas rīkus. Izvēlētā valoda tiek saglabāta tikai jūsu pārlūkā (localStorage), lai nākamreiz lapa atvērtos tajā pašā valodā.</p>
+          <p>Fonti tiek ielādēti no Google Fonts, tāpēc jūsu pārlūks sazinās ar Google serveriem un nodod tiem savu IP adresi. Vietni mitina GitHub Pages (GitHub, Inc.), kas lapu parādīšanai tehniski apstrādā apmeklētāja IP adresi.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>06</span>Kas vēl redz datus</h2>
+        <div class="policy-body">
+          <p>E-pasta vēstules mūs sasniedz caur jūsu un mūsu e-pasta pakalpojumu sniedzējiem. Mēs jūsu datus nepārdodam un nepublicējam. Nododam tos tikai tad, ja tas nepieciešams darba izpildei vai to prasa likums.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>07</span>Cik ilgi glabājam</h2>
+        <div class="policy-body">
+          <p>Saraksti glabājam tik ilgi, cik tas nepieciešams pieprasījuma izskatīšanai un vienošanās izpildei. Grāmatvedības dokumentus glabājam normatīvajos aktos noteikto laiku.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>08</span>Jūsu tiesības</h2>
+        <div class="policy-body">
+          <p>Jums ir tiesības pieprasīt piekļuvi saviem datiem, to labošanu vai dzēšanu, apstrādes ierobežošanu, kā arī iebilst pret apstrādi. Rakstiet uz <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>.</p>
+          <p>Ja uzskatāt, ka jūsu dati tiek apstrādāti nepareizi, varat vērsties Datu valsts inspekcijā (<a href="https://www.dvi.gov.lv/" target="_blank" rel="noopener noreferrer">www.dvi.gov.lv</a>).</p>
+        </div>
+      </section>
+    </article>
+
+    <article lang="ru" data-policy="ru" hidden>
+      <div class="legal-head">
+        <div>
+          <p class="section-kicker">SIA MEBTEX</p>
+          <h1>Политика <span class="word">конфиден&shy;циальности</span></h1>
+        </div>
+        <div>
+          <p class="legal-lead">Здесь описано, какие персональные данные мы обрабатываем, когда вы с нами связываетесь, и какие у вас есть права.</p>
+          <p class="legal-date">Действует с 16 декабря 2026 года.</p>
+        </div>
+      </div>
+      <section class="policy-item">
+        <h2><span>01</span>Оператор данных</h2>
+        <div class="policy-body">
+          <p>Оператор персональных данных: SIA MEBTEX, рег. № 40003777644, адрес: Līves iela 13A, Rīga, LV-1002.</p>
+          <p>Связь: <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>, <a href="tel:+37129284946">+371 29284946</a>.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>02</span>Какие данные мы обрабатываем</h2>
+        <div class="policy-body">
+          <p>Данные, которые вы сами отправляете нам по электронной почте или сообщаете по телефону: имя, номер телефона, адрес электронной почты, выбранный вид заказа и описание проекта, а также другую информацию, которую вы добавите в письмо.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>03</span>Цель и правовое основание</h2>
+        <div class="policy-body">
+          <p>Мы используем данные, чтобы ответить на ваш запрос, подготовить ценовое предложение и договориться о работе и сроках.</p>
+          <p>Основание: действия по вашему запросу до заключения договора и исполнение договора (пункт b) части 1 статьи 6 GDPR), а также наш законный интерес отвечать на полученные письма (пункт f) части 1 статьи 6 GDPR).</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>04</span>Как работает форма заявки</h2>
+        <div class="policy-body">
+          <p>Форма на сайте не отправляет данные на сервер сайта. Она открывает вашу почтовую программу с готовым письмом на адрес <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>. Письмо отправляется только тогда, когда вы сами отправите его из своей почтовой программы.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>05</span>Cookies и технические данные</h2>
+        <div class="policy-body">
+          <p>Сайт не использует cookies, инструменты статистики или рекламы. Выбранный язык сохраняется только в вашем браузере (localStorage), чтобы в следующий раз страница открылась на том же языке.</p>
+          <p>Шрифты загружаются с Google Fonts, поэтому ваш браузер обращается к серверам Google и передаёт им свой IP-адрес. Сайт размещён на GitHub Pages (GitHub, Inc.), который для показа страниц технически обрабатывает IP-адрес посетителя.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>06</span>Кто ещё видит данные</h2>
+        <div class="policy-body">
+          <p>Письма доходят до нас через почтовые сервисы, ваш и наш. Мы не продаём и не публикуем ваши данные. Передаём их только тогда, когда это нужно для выполнения работы или этого требует закон.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>07</span>Сколько мы храним данные</h2>
+        <div class="policy-body">
+          <p>Переписку храним столько, сколько нужно для рассмотрения запроса и выполнения договорённости. Бухгалтерские документы храним в течение срока, установленного законом.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>08</span>Ваши права</h2>
+        <div class="policy-body">
+          <p>Вы вправе запросить доступ к своим данным, их исправление или удаление, ограничение обработки, а также возразить против обработки. Пишите на <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>.</p>
+          <p>Если вы считаете, что ваши данные обрабатываются неправильно, вы можете обратиться в Государственную инспекцию данных Латвии (<a href="https://www.dvi.gov.lv/" target="_blank" rel="noopener noreferrer">www.dvi.gov.lv</a>).</p>
+        </div>
+      </section>
+    </article>
+
+    <article lang="en" data-policy="en" hidden>
+      <div class="legal-head">
+        <div>
+          <p class="section-kicker">SIA MEBTEX</p>
+          <h1>Privacy policy</h1>
+        </div>
+        <div>
+          <p class="legal-lead">This page explains which personal data we process when you contact us and what rights you have.</p>
+          <p class="legal-date">Effective from 16 December 2026.</p>
+        </div>
+      </div>
+      <section class="policy-item">
+        <h2><span>01</span>Controller</h2>
+        <div class="policy-body">
+          <p>The controller of personal data is SIA MEBTEX, reg. No. 40003777644, address: Līves iela 13A, Rīga, LV-1002, Latvia.</p>
+          <p>Contact: <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>, <a href="tel:+37129284946">+371 29284946</a>.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>02</span>What data we process</h2>
+        <div class="policy-body">
+          <p>The data you send us by email or give us by phone: name, phone number, email address, the type of order you choose and the project description, as well as any other information you add to your message.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>03</span>Purpose and legal basis</h2>
+        <div class="policy-body">
+          <p>We use the data to answer your enquiry, prepare a price quote and agree on the work and the schedule.</p>
+          <p>Legal basis: steps taken at your request before entering into a contract and the performance of a contract (Article 6(1)(b) GDPR), and our legitimate interest in answering the messages we receive (Article 6(1)(f) GDPR).</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>04</span>How the enquiry form works</h2>
+        <div class="policy-body">
+          <p>The form on this website does not send any data to the website's server. It opens your email app with a prepared message addressed to <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>. The message is only sent when you send it yourself from your email app.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>05</span>Cookies and technical data</h2>
+        <div class="policy-body">
+          <p>The website uses no cookies, analytics or advertising tools. Your language choice is stored only in your browser (localStorage), so the page opens in the same language next time.</p>
+          <p>Fonts are loaded from Google Fonts, so your browser connects to Google's servers and passes them your IP address. The website is hosted on GitHub Pages (GitHub, Inc.), which technically processes visitors' IP addresses to deliver the pages.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>06</span>Who else sees the data</h2>
+        <div class="policy-body">
+          <p>Emails reach us through your email provider and ours. We do not sell or publish your data. We share it only when this is needed to carry out the work or when the law requires it.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>07</span>How long we keep it</h2>
+        <div class="policy-body">
+          <p>We keep correspondence for as long as it is needed to handle your enquiry and carry out what was agreed. Accounting documents are kept for the period required by law.</p>
+        </div>
+      </section>
+      <section class="policy-item">
+        <h2><span>08</span>Your rights</h2>
+        <div class="policy-body">
+          <p>You have the right to request access to your data, its correction or erasure, restriction of processing, and to object to processing. Write to <a href="mailto:mebtex@inbox.lv">mebtex@inbox.lv</a>.</p>
+          <p>If you believe your data is being processed incorrectly, you can contact the Data State Inspectorate of Latvia (<a href="https://www.dvi.gov.lv/" target="_blank" rel="noopener noreferrer">www.dvi.gov.lv</a>).</p>
+        </div>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-main">
+    <a class="footer-brand" href="/" aria-label="MEBTEX sākumlapa" data-i18n-aria="brandHome"><img src="/img/mebtex-logo.png" width="353" height="66" alt="MEBTEX Mēbeļu tehnoloģijas"></a>
+    <div class="footer-links">
+      <a href="/#darbi" data-i18n="navWork">Darbi</a>
+      <a href="/#mebeles" data-i18n="navFurniture">Mēbeles</a>
+      <a href="/#jahtas" data-i18n="navYachts">Jahtām</a>
+      <a href="/#slegi" data-i18n="navShutters">Slēģi</a>
+      <a href="/#par-mebtex" data-i18n="navAbout">Par MEBTEX</a>
+      <a href="/privatuma-politika/" aria-current="page" data-i18n="privacy">Privātuma politika</a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>© 2026 SIA MEBTEX, <span data-i18n="regNo">reģ. Nr.</span> 40003777644 · <span data-i18n="credit">Mājaslapa</span>: <a href="https://vasylian.com/" style="color:inherit;text-decoration:underline;text-underline-offset:.15em">vasylian.com</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    lv: { pageTitle: "Privātuma politika | SIA MEBTEX", pageDescription: "SIA MEBTEX privātuma politika: kādus personas datus apstrādājam, kad sazināties ar mums, un kādas ir jūsu tiesības.", skipLink: "Pāriet uz saturu", brandHome: "MEBTEX sākumlapa", languageLabel: "Valoda", ctaQuote: "Saņemt cenas piedāvājumu", back: "Uz sākumlapu", navWork: "Darbi", navFurniture: "Mēbeles", navYachts: "Jahtām", navShutters: "Slēģi", navAbout: "Par MEBTEX", privacy: "Privātuma politika", regNo: "reģ. Nr.", credit: "Mājaslapa" },
+    ru: { pageTitle: "Политика конфиденциальности | SIA MEBTEX", pageDescription: "Политика конфиденциальности SIA MEBTEX: какие персональные данные мы обрабатываем, когда вы с нами связываетесь, и какие у вас есть права.", skipLink: "Перейти к содержанию", brandHome: "Главная страница MEBTEX", languageLabel: "Язык", ctaQuote: "Запросить расчёт цены", back: "На главную", navWork: "Работы", navFurniture: "Мебель", navYachts: "Для яхт", navShutters: "Ставни", navAbout: "О MEBTEX", privacy: "Политика конфиденциальности", regNo: "рег. №", credit: "Сайт" },
+    en: { pageTitle: "Privacy policy | SIA MEBTEX", pageDescription: "SIA MEBTEX privacy policy: which personal data we process when you contact us and what rights you have.", skipLink: "Skip to content", brandHome: "MEBTEX homepage", languageLabel: "Language", ctaQuote: "Request a price quote", back: "Back to homepage", navWork: "Work", navFurniture: "Furniture", navYachts: "Yachts", navShutters: "Shutters", navAbout: "About MEBTEX", privacy: "Privacy policy", regNo: "Reg. No.", credit: "Website" }
+  };
+  var KEY = "mebtex-language";
+  function each(selector, fn) { Array.prototype.forEach.call(document.querySelectorAll(selector), fn); }
+  function stored() {
+    try { var s = window.localStorage.getItem(KEY); return T[s] ? s : "lv"; } catch (e) { return "lv"; }
+  }
+  function apply(lang) {
+    var d = T[lang];
+    if (!d) return;
+    document.documentElement.lang = lang;
+    document.title = d.pageTitle;
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute("content", d.pageDescription);
+    each("[data-i18n]", function (el) { var v = d[el.getAttribute("data-i18n")]; if (v !== undefined) el.textContent = v; });
+    each("[data-i18n-aria]", function (el) { var v = d[el.getAttribute("data-i18n-aria")]; if (v !== undefined) el.setAttribute("aria-label", v); });
+    each("[data-policy]", function (el) { el.hidden = el.getAttribute("data-policy") !== lang; });
+    each("[data-lang]", function (b) { var on = b.getAttribute("data-lang") === lang; b.classList.toggle("is-active", on); b.setAttribute("aria-pressed", String(on)); });
+    try { window.localStorage.setItem(KEY, lang); } catch (e) { /* storage can be blocked; the page works without it */ }
+  }
+  each("[data-lang]", function (b) { b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); }); });
+  apply(stored());
+})();
+</script>
+</body>
+</html>
